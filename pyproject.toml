@@ -17,7 +17,7 @@ classifiers = [
 	"Topic :: Scientific/Engineering",
 	"Programming Language :: Python :: 3",
 ]
-# Abhängigkeiten abgestimmt mit _pixi.toml (nighres benötigt antspyx<=0.5.2; Kompromiss für gemeinsame Umgebung)
+
 dependencies = [
 	"pyradiomics>=3.1.0",
 	"antspyx<=0.5.2",
